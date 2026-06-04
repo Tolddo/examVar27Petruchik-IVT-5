@@ -1,0 +1,148 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #101828;
+    background: #f3f6fa;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 32px;
+    color: white;
+    background: #202832;
+}
+
+h1, h2 {
+    margin: 0;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(280px, 1fr));
+    gap: 16px;
+    max-width: 1160px;
+    margin: 20px auto;
+    padding: 0 16px;
+}
+
+.panel {
+    padding: 18px;
+    border: 1px solid #d5dde7;
+    border-radius: 6px;
+    background: white;
+}
+
+.auth-panel {
+    display: flex;
+    flex-direction: column;
+}
+
+.auth-panel form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+}
+
+.auth-panel button[type="submit"] {
+    margin-top: auto;
+}
+
+.wide {
+    grid-column: 1 / -1;
+}
+
+form {
+    display: grid;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+label {
+    font-size: 14px;
+}
+
+input, select, button {
+    min-height: 38px;
+    padding: 8px 10px;
+    border: 1px solid #bec9d6;
+    border-radius: 4px;
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+    color: white;
+    border-color: #1f6feb;
+    background: #1f6feb;
+}
+
+.secondary {
+    color: #1b2733;
+    border-color: #bec9d6;
+    background: white;
+}
+
+.hidden {
+    display: none;
+}
+
+.muted {
+    margin-top: 12px;
+    color: #667085;
+}
+
+.grid-form {
+    grid-template-columns: repeat(4, minmax(120px, 1fr));
+}
+
+.section-head {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    align-items: center;
+}
+
+.list {
+    display: grid;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.car {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+    align-items: center;
+    padding: 10px;
+    border: 1px solid #d5dde7;
+    border-radius: 4px;
+}
+
+.danger {
+    color: #c1121f;
+    border-color: #c1121f;
+    background: white;
+}
+
+pre {
+    overflow: auto;
+    min-height: 120px;
+    padding: 12px;
+    color: #e5edf5;
+    background: #111827;
+    border-radius: 4px;
+}
+
+@media (max-width: 760px) {
+    .layout,
+    .grid-form {
+        grid-template-columns: 1fr;
+    }
+}
